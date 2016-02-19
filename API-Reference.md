@@ -7,7 +7,7 @@ The starterkit has a number of custom functions to help aid theme development. T
 _Parameters_
 
 * `$field (string)`: the name of the field as created in the ACF admin.
-* `$args (array)`: a number of options to dictate what should be rendered.
+* `$args (array)`: an array of options to dictate what should be rendered.
   * `id (number)`: the post id to check this field for.
   * `before (string)`: the html to appear before the field.
   * `after  (string)`: the html to appear after the field.
